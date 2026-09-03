@@ -6,34 +6,44 @@
 
 - [[Why]]
 - [[The-Idea|The Idea]]
-- [[Wiki-Index|🗺️ Wiki Index]]
-- [[Development-Architecture|How We Build]]
+- [[Wiki-Map|🗺️ Wiki Map]]
+- [[Development-Architecture|How We Develop]]
 
-### Explore the platform
+### Core idea
 
-- [[Architecture]]
 - [[The-Ring|The Ring]]
 - [[The-Donkeys|The Donkeys]]
 - [[Grace-and-State-Space|Grace & State Space]]
-- [[Energy-and-Angular-Momentum|Energy & Momentum]]
+- [[Energy-and-Angular-Momentum|Energy & Angular Momentum]]
 
-### Learn & verify
+### System architecture
+
+- [[Architecture|Architecture Overview]]
+  - [[Architecture-Backbone-Contract|Backbone Contract]]
+  - [[Architecture-Ring-Stations|Ring Stations]]
+  - [[Architecture-Earth-Coupling|Earth Coupling]]
+  - [[Architecture-Donkey-Stage|Donkey Stage]]
+  - [[Architecture-Capture-and-Release|Capture & Release]]
+  - [[Architecture-Free-Flight-and-Routing|Free Flight & Routing]]
+  - [[Architecture-Power-and-Energy|Power & Energy]]
+  - [[Architecture-Angular-Momentum|Angular Momentum]]
+  - [[Architecture-Control-and-Timing|Control & Timing]]
+  - [[Architecture-Atmosphere-and-Terminals|Atmosphere & Terminals]]
+  - [[Architecture-Failure-and-Recovery|Failure & Recovery]]
+  - [[Architecture-Construction-and-Growth|Construction & Growth]]
+  - [[Architecture-Borrowed-Technology|Borrowed Technology]]
+  - [[Architecture-Kill-Criteria|Kill Criteria]]
+
+### Research
 
 - [[Prior-Art|Prior Art]]
 - [[Kill-Tests|Kill Tests]]
 - [[Research-Roadmap|Research Roadmap]]
-- [[Open-Questions|Open Questions]]
 
-### Participate
-
-- [[How-to-Contribute|How to Contribute]]
-- [[Glossary]]
-- [[Sources-and-Citations|Sources & Citations]]
-
-### About this wiki
+### The human commons
 
 - [[Development-Architecture|Development Architecture]]
-- [[Wiki-Index|Wiki Index]]
+- [[Wiki-Map|Wiki Map]]
 
 ---
 
