@@ -1,0 +1,45 @@
+# Architecture - Control and Timing
+
+SpaceDonkey should be controlled hierarchically.
+
+No single fast controller needs to command the entire planet-sized machine at servo frequency.
+
+## Control layers
+
+### Global backbone control
+
+Slow dynamics: ring centering, global modes, phase relative to Earth, thermal expansion, momentum balance, traffic allocation.
+
+### Station control
+
+Local structural state, energy storage, Donkey scheduling, neighboring-station coordination, fault isolation.
+
+### Donkey servo control
+
+Fast dynamics: motor torque, tether/arm state, capture carriage trajectory, release timing, local vibration suppression.
+
+### Payload guidance
+
+State estimation, approach correction, attitude, capture handshake, post-release navigation.
+
+## Shared timing
+
+The network is fundamentally phase-sensitive. Every useful capture is a rendezvous between moving objects.
+
+Therefore timing error must be treated as a physical state variable, not merely a software detail.
+
+## Predict, then correct locally
+
+Long-horizon route planning should predict a capture corridor. Local sensing should close the final error.
+
+The intended pattern is:
+
+**global prediction → local acquisition → mechanical certainty**.
+
+## Authority boundaries
+
+A local Donkey controller may reject an unsafe capture even if a global route planner requested it. A station may safe its hardware without permission from a planetary optimizer.
+
+This is both a reliability feature and an alignment feature: recursive capability should not silently acquire recursive authority.
+
+Related: [[Architecture - Failure and Recovery|Architecture-Failure-and-Recovery]].
