@@ -1,35 +1,40 @@
-**SPACE DONKEY**
+## 🫏 SpaceDonkey
 
-- [Home](Home)
-- [Why](Why)
-- [The Idea](The-Idea)
+**[[Home|🚀 Home]]**
 
-**ARCHITECTURE**
+### Start here
 
-- [Architecture](Architecture)
-- [Backbone Contract](Architecture-Backbone-Contract)
-- [Ring Stations](Architecture-Ring-Stations)
-- [Earth Coupling](Architecture-Earth-Coupling)
-- [Donkey Stage](Architecture-Donkey-Stage)
-- [Capture & Release](Architecture-Capture-and-Release)
-- [Free Flight & Routing](Architecture-Free-Flight-and-Routing)
-- [Power & Energy](Architecture-Power-and-Energy)
-- [Angular Momentum](Architecture-Angular-Momentum)
-- [Control & Timing](Architecture-Control-and-Timing)
-- [Atmosphere & Terminals](Architecture-Atmosphere-and-Terminals)
-- [Failure & Recovery](Architecture-Failure-and-Recovery)
-- [Construction & Growth](Architecture-Construction-and-Growth)
-- [Borrowed Technology](Architecture-Borrowed-Technology)
-- [Architecture Kill Criteria](Architecture-Kill-Criteria)
+- [[Why]]
+- [[The-Idea|The Idea]]
+- [[Wiki-Index|🗺️ Wiki Index]]
+- [[Development-Architecture|How We Build]]
 
-**RESEARCH**
+### Explore the platform
 
-- [The Ring](The-Ring)
-- [The Donkeys](The-Donkeys)
-- [Grace & State Space](Grace-and-State-Space)
-- [Energy & Angular Momentum](Energy-and-Angular-Momentum)
-- [Prior Art](Prior-Art)
-- [Kill Tests](Kill-Tests)
-- [Research Roadmap](Research-Roadmap)
+- [[Architecture]]
+- [[The-Ring|The Ring]]
+- [[The-Donkeys|The Donkeys]]
+- [[Grace-and-State-Space|Grace & State Space]]
+- [[Energy-and-Angular-Momentum|Energy & Momentum]]
+
+### Learn & verify
+
+- [[Prior-Art|Prior Art]]
+- [[Kill-Tests|Kill Tests]]
+- [[Research-Roadmap|Research Roadmap]]
+- [[Open-Questions|Open Questions]]
+
+### Participate
+
+- [[How-to-Contribute|How to Contribute]]
+- [[Glossary]]
+- [[Sources-and-Citations|Sources & Citations]]
+
+### About this wiki
+
+- [[Development-Architecture|Development Architecture]]
+- [[Wiki-Index|Wiki Index]]
+
+---
 
 **DONKEY THIS ASS TO SPACE**
