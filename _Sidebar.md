@@ -54,3 +54,7 @@ Related:
 
 The wiki carries human meaning, synthesis, disagreement, and priorities.
 The repository underneath carries executable evidence.
+
+[[Wiki-Architecture]]
+
+All platforms contain structural bias.  This page exposes those for git wiki, for Development use.
