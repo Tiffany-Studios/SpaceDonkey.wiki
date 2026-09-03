@@ -1,50 +1,56 @@
-## 🫏 SpaceDonkey
+# Wiki Map
 
-**[[Home|🚀 Home]]**
+This page maps the SpaceDonkey wiki as a network of related ideas.
 
-### Start here
+It is not a reading order.
 
-- [[Why]]
-- [[The-Idea|The Idea]]
-- [[Wiki-Map|🗺️ Wiki Map]]
-- [[Development-Architecture|How We Develop]]
+## The central question
 
-### Core idea
+[[The-Idea]]
+↳ depends on [[The-Ring]] and [[The-Donkeys]]
+↳ motivated by [[Grace-and-State-Space]]
+↳ constrained by [[Energy-and-Angular-Momentum]]
+↳ challenged by [[Kill-Tests]]
 
-- [[The-Ring|The Ring]]
-- [[The-Donkeys|The Donkeys]]
-- [[Grace-and-State-Space|Grace & State Space]]
-- [[Energy-and-Angular-Momentum|Energy & Angular Momentum]]
+## Backbone
 
-### System architecture
+[[Architecture]]
+→ [[Architecture-Backbone-Contract]]
+→ [[Architecture-Ring-Stations]]
+→ [[Architecture-Earth-Coupling]]
 
-- [[Architecture|Architecture Overview]]
-  - [[Architecture-Backbone-Contract|Backbone Contract]]
-  - [[Architecture-Ring-Stations|Ring Stations]]
-  - [[Architecture-Earth-Coupling|Earth Coupling]]
-  - [[Architecture-Donkey-Stage|Donkey Stage]]
-  - [[Architecture-Capture-and-Release|Capture & Release]]
-  - [[Architecture-Free-Flight-and-Routing|Free Flight & Routing]]
-  - [[Architecture-Power-and-Energy|Power & Energy]]
-  - [[Architecture-Angular-Momentum|Angular Momentum]]
-  - [[Architecture-Control-and-Timing|Control & Timing]]
-  - [[Architecture-Atmosphere-and-Terminals|Atmosphere & Terminals]]
-  - [[Architecture-Failure-and-Recovery|Failure & Recovery]]
-  - [[Architecture-Construction-and-Growth|Construction & Growth]]
-  - [[Architecture-Borrowed-Technology|Borrowed Technology]]
-  - [[Architecture-Kill-Criteria|Kill Criteria]]
+Related:
+[[The-Ring]]
+[[Architecture-Power-and-Energy]]
+[[Architecture-Angular-Momentum]]
+[[Architecture-Failure-and-Recovery]]
 
-### Research
+## Payload path
 
-- [[Prior-Art|Prior Art]]
-- [[Kill-Tests|Kill Tests]]
-- [[Research-Roadmap|Research Roadmap]]
+[[The-Donkeys]]
+→ [[Architecture-Donkey-Stage]]
+→ [[Architecture-Capture-and-Release]]
+→ [[Architecture-Free-Flight-and-Routing]]
 
-### The human commons
+Related:
+[[Grace-and-State-Space]]
+[[Architecture-Control-and-Timing]]
+[[Architecture-Atmosphere-and-Terminals]]
 
-- [[Development-Architecture|Development Architecture]]
-- [[Wiki-Map|Wiki Map]]
+## Reality checks
 
----
+[[Prior-Art]]
+↔ [[Architecture-Borrowed-Technology]]
 
-**DONKEY THIS ASS TO SPACE**
+[[Kill-Tests]]
+↔ [[Architecture-Kill-Criteria]]
+
+[[Research-Roadmap]]
+→ future evidence
+
+## Human development layer
+
+[[Development-Architecture]]
+
+The wiki carries human meaning, synthesis, disagreement, and priorities.
+The repository underneath carries executable evidence.
