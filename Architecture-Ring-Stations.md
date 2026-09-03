@@ -46,3 +46,12 @@ It is:
 > **Where does another station materially enlarge the set of recoverable routes?**
 
 Related: [[Architecture - Free Flight and Routing|Architecture-Free-Flight-and-Routing]], [[Architecture - Control and Timing|Architecture-Control-and-Timing]].
+
+## Prior art
+<!-- prior-art-citations-v1 -->
+
+Ring stations are not a SpaceDonkey invention. Birch's orbital-ring work explicitly separates a fast orbital ring from electromagnetically supported skyhooks that can hold station relative to Earth and support hanging infrastructure. [Birch 1982](https://nss.org/wp-content/uploads/Orbital-Rings.pdf)
+
+Meulenberg and Poston later proposed an equatorial ring carrying rotating sling modules, solar power, and station-keeping hardware. [Sling-on-a-Ring, 2011](https://doi.org/10.1016/j.phpro.2011.08.021) Their related LEO Archipelago work treats circumterrestrial rings as reusable infrastructure for communications, transport, and power. [LEO Archipelago](https://arxiv.org/abs/1009.4043)
+
+SpaceDonkey borrows the **station as reusable infrastructure node** and then asks whether many heterogeneous stations can be arranged for reachable-state overlap rather than one/few heroic transfers.

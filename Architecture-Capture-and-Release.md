@@ -37,3 +37,12 @@ Timing, direction, structural recoil, payload attitude, and next-stage geometry 
 A good release leaves options.
 
 Related: [[Architecture - Free Flight and Routing|Architecture-Free-Flight-and-Routing]], [[Grace and State Space|Grace-and-State-Space]].
+
+## Prior art
+<!-- prior-art-citations-v1 -->
+
+Capture is already recognized as a central difficulty in rotating-tether systems. The HASTOL team treated rendezvous and grapple engagement as key technical issues requiring detailed simulation. [HASTOL Phase II Final Report](https://www.niac.usra.edu/files/studies/final_report/391Grant.pdf)
+
+NASA's MXER design work specifically calls out reliable, lightweight catch/release mechanisms and tolerance to position and velocity error as development requirements. [MXER design concept](https://ntrs.nasa.gov/citations/20060005548) A later MXER dynamics study describes a roughly 100 km tether spinning with a 6–7 minute period and a payload-capture window of only a few seconds, with position prediction on the order of a meter. [MXER Simulation Study](https://ntrs.nasa.gov/citations/20060051892)
+
+Those results are exactly why SpaceDonkey treats **grace** as a first-class architectural variable rather than assuming precision rendezvous becomes easy merely because guidance is good.

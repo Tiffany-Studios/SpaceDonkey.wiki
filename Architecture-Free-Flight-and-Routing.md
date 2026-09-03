@@ -51,3 +51,12 @@ The stronger design objective is not mere non-empty intersection but **large, ro
 That is the core reason to investigate high stage count.
 
 Related: [[Grace and State Space|Grace-and-State-Space]].
+
+## Prior art
+<!-- prior-art-citations-v1 -->
+
+Sequential transfer between rotating tethers is not novel by itself. Kazanskii's 2026 *Space-Clock Elevator* numerically studies multiple rotating tethers at different orbital radii connected by intermediate elliptical free-flight nodes, with payloads transferred sequentially through the system. [Space-Clock Elevator](https://arxiv.org/abs/2604.11221)
+
+HASTOL also relies on a ballistic vehicle trajectory into a timed tether rendezvous rather than permanent attachment from launch onward. [HASTOL Phase II Final Report](https://www.niac.usra.edu/files/studies/final_report/391Grant.pdf)
+
+SpaceDonkey's target is narrower: use **many overlapping capture/release envelopes** so free flight becomes a routing resource, including alternate catches and recoverable misses, rather than merely a prescribed transfer arc between a small number of nodes.

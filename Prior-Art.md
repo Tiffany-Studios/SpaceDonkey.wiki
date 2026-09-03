@@ -91,3 +91,20 @@ The research target is not ownership of the components. It is whether a particul
 If prior literature already demonstrates that exact objective, excellent: SpaceDonkey should cite it and move forward from there.
 
 [[Home]] · [[The-Idea]] · [[Grace-and-State-Space]] · [[Research-Roadmap]]
+
+## Architecture citation map
+<!-- prior-art-citations-v1 -->
+
+The architecture handbook now cites prior art at the point where each mechanism enters the design. Core anchors:
+
+1. Paul Birch, *Orbital Ring Systems and Jacob's Ladders — I*, JBIS 35 (1982), 475–497. [PDF](https://nss.org/wp-content/uploads/Orbital-Rings.pdf)
+2. Boeing / Tethers Unlimited, *Hypersonic Airplane Space Tether Orbital Launch (HASTOL) Architecture Study, Phase II Final Report* (2001). [NIAC PDF](https://www.niac.usra.edu/files/studies/final_report/391Grant.pdf)
+3. Canfield et al., *A Model for Dynamic Simulation and Analysis of Tether Momentum Exchange* (2002). [NASA NTRS](https://ntrs.nasa.gov/citations/20020046691)
+4. McCandless et al., *Design Concept for a Reusable/Propellantless MXER Tether Space Transportation System*. [NASA NTRS](https://ntrs.nasa.gov/citations/20060005548)
+5. Levin, *MXER Simulation Study (Appendix A)* (2006). [NASA NTRS](https://ntrs.nasa.gov/citations/20060051892)
+6. Bonometti et al., *2006 Status of the Momentum eXchange Electrodynamic Re-Boost (MXER) Tether Development*. [NASA NTRS](https://ntrs.nasa.gov/citations/20060047739)
+7. Meulenberg & Balaji, *The LEO Archipelago* (2010). [arXiv:1009.4043](https://arxiv.org/abs/1009.4043)
+8. Meulenberg & Poston, *Sling-on-a-Ring: Structure for an elevator to LEO*, Physics Procedia 20 (2011), 222–231. [DOI](https://doi.org/10.1016/j.phpro.2011.08.021)
+9. Maksim A. Kazanskii, *Space-Clock Elevator: Multi-Stage Orbital Transport via Rotating Tethers and Elliptical Nodes* (2026). [arXiv:2604.11221](https://arxiv.org/abs/2604.11221)
+
+The purpose of this list is defensive clarity, not novelty theater: SpaceDonkey should **borrow everything it can and discard whatever does not remain true under its own architecture.**

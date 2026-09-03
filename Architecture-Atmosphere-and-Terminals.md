@@ -41,3 +41,12 @@ The Donkey network is an Earth-to-orbital-state machine, not necessarily the ent
 If all useful low-stage geometries incur unacceptable drag, heating, or safety burden, the ring network should simply begin higher and borrow a different first-stage system.
 
 Related: [[Architecture - Borrowed Technology|Architecture-Borrowed-Technology]].
+
+## Prior art
+<!-- prior-art-citations-v1 -->
+
+Atmospheric pickup by rotating tether has already been studied aggressively. HASTOL's Phase II architecture used a hypersonic aircraft on a suborbital trajectory to meet a rotating tether tip at high altitude; the report explicitly trades rendezvous altitude, vehicle speed, aerodynamic drag, heating, and acceleration constraints. [HASTOL Phase II Final Report](https://www.niac.usra.edu/files/studies/final_report/391Grant.pdf)
+
+*Sling-on-a-Ring* proposed rotating slings roughly 600 km long that descend from an orbital ring to about 13 km altitude for aircraft pickup, with split-second release/capture timing. [Meulenberg & Poston 2011](https://doi.org/10.1016/j.phpro.2011.08.021)
+
+SpaceDonkey therefore does **not** assume the first Donkey should begin at sea level. The lower terminal is an optimization problem: conventional launch, aircraft, hypersonic first stage, high-altitude platform, or another bridge to the first safe capture corridor may be better.

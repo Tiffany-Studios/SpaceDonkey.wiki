@@ -51,3 +51,12 @@ Earth → coupling → backbone → Donkey → payload
 The corresponding change in Earth's rotation would be tiny for ordinary launch traffic, but the accounting remains physically explicit.
 
 Related: [[Architecture - Angular Momentum|Architecture-Angular-Momentum]].
+
+## Prior art
+<!-- prior-art-citations-v1 -->
+
+Existing tether literature already separates momentum exchange from momentum restoration. NASA's MXER concept throws a payload by giving up facility orbital energy/momentum, then proposes electrodynamic reboost by coupling a conducting tether to Earth's magnetic field. [NASA MXER design concept](https://ntrs.nasa.gov/citations/20060005548) Earlier MXER modeling describes the facility as a momentum wheel that can rebuild its state between payload transfers. [NASA momentum-exchange model](https://ntrs.nasa.gov/citations/20020046691)
+
+HASTOL likewise incorporated a conducting tether element intended to restore boost-facility momentum through electrodynamic force. [HASTOL Phase II Final Report](https://www.niac.usra.edu/files/studies/final_report/391Grant.pdf)
+
+SpaceDonkey keeps this bookkeeping explicit while leaving the final Earth-coupling mechanism open: mechanical anchoring, electromagnetic coupling, electrodynamic tethering, inbound regenerative traffic, or another physically closed path may win.

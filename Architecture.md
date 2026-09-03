@@ -82,3 +82,16 @@ Those are implementation choices and kill tests, not dogma.
 What is frozen enough to test is the **interface** between them: a stable planetary backbone supplies powered momentum-exchange stages whose reachable-state envelopes overlap enough to form a robust route to orbit.
 
 See also [[The Idea]], [[Prior Art|Prior-Art]], and [[Kill Tests|Kill-Tests]].
+
+## Prior-art anchors
+<!-- prior-art-citations-v1 -->
+
+The architecture deliberately starts from mechanisms that already have substantial prior art rather than claiming the whole stack as new.
+
+- **Planetary rings and ring stations:** Paul Birch's 1982 *Orbital Ring Systems and Jacob's Ladders — I* develops low-orbit rings carrying electromagnetically supported, Earth-stationary skyhooks and hanging ladders. [Birch 1982](https://nss.org/wp-content/uploads/Orbital-Rings.pdf)
+- **Atmospheric rendezvous with a rotating tether:** Boeing/Tethers Unlimited's NIAC HASTOL study models a hypersonic vehicle meeting a rotating tether tip whose velocity is matched near rendezvous. [HASTOL Phase II Final Report, 2001](https://www.niac.usra.edu/files/studies/final_report/391Grant.pdf)
+- **Reusable momentum-exchange tether and precision capture:** NASA's MXER work studies reusable rotating tethers, catch/release mechanisms, electrodynamic reboost, and capture windows on the order of seconds. [MXER design concept](https://ntrs.nasa.gov/citations/20060005548) · [MXER simulation study](https://ntrs.nasa.gov/citations/20060051892)
+- **Ring plus rotating sling:** Meulenberg and Poston's *Sling-on-a-Ring* explicitly combines an equatorial orbital ring with rotating sling modules. [Physics Procedia 20 (2011), 222–231](https://doi.org/10.1016/j.phpro.2011.08.021)
+- **Multiple sequential rotating tethers:** Kazanskii's 2026 *Space-Clock Elevator* studies payload transfer through multiple synchronized rotating tethers and intermediate free-flight nodes. [arXiv:2604.11221](https://arxiv.org/abs/2604.11221)
+
+SpaceDonkey's narrower architectural bet is therefore **not** "rings" or "rotating tethers" in isolation. It is whether a very high-stage-count network of independently powered momentum-exchange stages can trade maximum throw for **grace, overlap, alternate routing, and recovery**.

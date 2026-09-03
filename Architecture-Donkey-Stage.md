@@ -40,3 +40,14 @@ A likely architecture uses different Donkey families for different regimes:
 - terminal: final insertion or handoff to another orbital system.
 
 Related: [[The Donkeys|The-Donkeys]], [[Architecture - Capture and Release|Architecture-Capture-and-Release]].
+
+## Prior art
+<!-- prior-art-citations-v1 -->
+
+The basic momentum-exchange stage has deep prior art. HASTOL studied a rotating orbital tether whose tip matches an incoming hypersonic payload near rendezvous, captures it, rotates it upward, and releases it into a higher-energy trajectory. [HASTOL Phase II Final Report](https://www.niac.usra.edu/files/studies/final_report/391Grant.pdf)
+
+NASA's MXER program developed the same family of reusable rotating-tether ideas further, including survivable tether materials, catch/release mechanisms, high-accuracy propagation, and electrodynamic reboost. [MXER status, 2006](https://ntrs.nasa.gov/citations/20060047739) [MXER design concept](https://ntrs.nasa.gov/citations/20060005548)
+
+*Sling-on-a-Ring* combines rotating sling modules directly with a circumterrestrial ring. [Meulenberg & Poston 2011](https://doi.org/10.1016/j.phpro.2011.08.021)
+
+The SpaceDonkey difference is architectural: **many powered stages, deliberately unequal, arranged as a recoverable network rather than one/few maximum-performance throws.**

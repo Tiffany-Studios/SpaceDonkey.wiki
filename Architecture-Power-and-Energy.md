@@ -49,3 +49,12 @@ Many stages may lower instantaneous demand per stage while increasing total infr
 The key architectural advantage is that peak payload power does not have to be generated onboard.
 
 Related: [[Energy and Angular Momentum|Energy-and-Angular-Momentum]].
+
+## Prior art
+<!-- prior-art-citations-v1 -->
+
+Reusable tether systems have long separated the high-power transfer event from slower facility recharge. NASA's MXER concept gives orbital energy to a payload during momentum exchange and proposes rebuilding the facility state through electrodynamic reboost without propellant. [MXER design concept](https://ntrs.nasa.gov/citations/20060005548) [A Model for Dynamic Simulation and Analysis of Tether Momentum Exchange](https://ntrs.nasa.gov/citations/20020046691)
+
+*Sling-on-a-Ring* likewise treats the ring as infrastructure for momentum and electrical-power storage and includes solar-power hardware. [Meulenberg & Poston 2011](https://doi.org/10.1016/j.phpro.2011.08.021)
+
+SpaceDonkey borrows the reusable-infrastructure logic while leaving the exact power source, storage technology, and recharge cadence open to engineering trade study.
