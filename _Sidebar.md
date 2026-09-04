@@ -1,6 +1,6 @@
-# Wiki Map
+# Wiki Navigation
 
-This page maps the SpaceDonkey wiki as a network of related ideas.
+This page navigates the SpaceDonkey wiki as a network of related ideas.
 
 It is not a reading order.
 
