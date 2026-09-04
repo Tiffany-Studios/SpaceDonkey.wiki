@@ -1,8 +1,6 @@
 # Wiki Navigation
 
-This page navigates the SpaceDonkey wiki as a network of related ideas.
-
-It is not a reading order.
+It is not a reading order for SpaceDonkey.
 
 ## The central question
 
