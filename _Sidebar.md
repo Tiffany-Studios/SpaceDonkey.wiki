@@ -56,3 +56,11 @@ The repository underneath carries executable evidence.
 [[Wiki-Architecture]]
 
 All platforms contain structural bias.  This page exposes those for git wiki, for Development use.
+
+[[Wiki-Map]]
+
+Pages grouped by ideas.
+
+[[Index]]
+
+Alphabetical index.
