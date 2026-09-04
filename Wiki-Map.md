@@ -1,6 +1,6 @@
 # Wiki Map
 
-This page exposes the SpaceDonkey wiki as a network of related ideas.
+This page, a human map, exposes the SpaceDonkey wiki as a network of related ideas.
 
 It is **not a reading order**.
 
