@@ -106,7 +106,7 @@ flowchart TB
 
 > **Humans determine what matters. Evidence constrains what survives. Machines expand what can be checked.**
 >
-> The lower layer **underwrites** the human commons; it does not silently become its author.
+> The lower layer **underwrites** the [[Human Commons]]; it does not silently become its author.
 
 ## The human surface
 
@@ -279,3 +279,4 @@ Citation status: supported
 Dimensional check: pass
 Simulation status: unresolved
 Evidence revision: abc123
+```
