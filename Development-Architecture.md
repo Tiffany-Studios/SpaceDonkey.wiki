@@ -204,6 +204,9 @@ A red check is evidence that something defined by that check failed.
 
 It is not automatically a judgment on the entire project.
 
+For the developer pattern that projects selected human claims into bounded,
+machine-checkable contracts, see [[Symbolic-Mappings-and-Mechanical-Witnesses]]
+
 ### Pull requests
 
 Pull requests propose changes to the executable record.
