@@ -408,6 +408,8 @@ The executable repository can carry:
 
 Neither layer silently acquires the authority of the other.
 
+Both can call from and eventually contribute to the [[Human-Commons]].
+
 ---
 
 # Motivation
@@ -434,9 +436,7 @@ The machine still has to survive physics.
 
 Not every page needs equal prominence.
 
-[[Temple#U2010to#U2010Claude]]
-
-is intentionally weird and intentionally peripheral.
+At least one easter egg is intentionally weird and intentionally peripheral.
 
 Its existence is part of the wiki's history and culture rather than the primary engineering argument.
 
