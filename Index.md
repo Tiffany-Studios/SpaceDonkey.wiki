@@ -145,6 +145,10 @@ Orders the research program from local mechanics and literature through progress
 
 ## S
 
+### [[Scalar-Confidence-and-Dimensional-Collapse]]
+
+An explanation of graceful compression.
+
 ### [[Symbolic-Mappings-and-Mechanical-Witnesses]]
 
 A developer pattern for connecting human-authored claims to automated checks.
