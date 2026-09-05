@@ -143,6 +143,14 @@ Orders the research program from local mechanics and literature through progress
 
 ---
 
+## S
+
+### [[Symbolic-Mappings-and-Mechanical-Witnesses]]
+
+A developer pattern for connecting human-authored claims to automated checks.
+
+---
+
 ## T
 
 ### [[The-Donkeys]]
