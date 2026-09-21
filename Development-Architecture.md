@@ -140,6 +140,12 @@ Enough useful humans may eventually form a movement capable of changing what the
 
 That is intentional.
 
+### The Human Surface in practice
+
+[![Watch: The Human Surface](https://img.youtube.com/vi/-fDHRKB-9n8/hqdefault.jpg)](https://www.youtube.com/shorts/-fDHRKB-9n8)
+
+*Watch: [The Human Surface](https://www.youtube.com/shorts/-fDHRKB-9n8)*
+
 ---
 
 ## The machine surface
