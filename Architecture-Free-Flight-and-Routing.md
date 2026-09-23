@@ -50,7 +50,30 @@ The stronger design objective is not mere non-empty intersection but **large, ro
 
 That is the core reason to investigate high stage count.
 
-Related: [[Grace and State Space|Grace-and-State-Space]].
+## Tethered Continuation
+
+A free-flight stage should not be treated as an isolated point in space.
+
+A Donkey exists in relation to the stages that may follow it: capture opportunities, alternate routes, recovery paths, and downstream release windows. Those continuations should remain locally legible without requiring the whole system to behave like one rigid machine.
+
+L.G. Meredith's *Rhobots in Space* offers a useful analogy. A waiting rhobot is joined to its continuation by a tethering cable, but the continuation follows with damped lag rather than rigidly. The result is a system in which the present can move while still **dragging its future behind it**.
+
+For SpaceDonkey, the principle is not literal cabling. It is **soft structural continuity**:
+
+> **Keep the next reachable states attached to the current one without forcing global rigidity.**
+
+This suggests several routing principles:
+
+- downstream options should remain explicit;
+- local stages may move independently while preserving continuity;
+- different kinds of links should remain distinguishable;
+- route crossings should not imply interaction;
+- slack, damping, buffering, and alternate paths are features rather than defects;
+- handoff should occur only when the local capture conditions are actually satisfied.
+
+Free flight is therefore not disconnection. It is **coupled freedom**: each stage moves locally while preserving enough structure for the next valid move to remain reachable.
+
+Related: [[Grace and State Space|Grace-and-State-Space][Architecture-Capture-and-Release][Architecture-Donkey-Stage]].
 
 ## Prior art
 <!-- prior-art-citations-v1 -->
@@ -60,3 +83,5 @@ Sequential transfer between rotating tethers is not novel by itself. Kazanskii's
 HASTOL also relies on a ballistic vehicle trajectory into a timed tether rendezvous rather than permanent attachment from launch onward. [HASTOL Phase II Final Report](https://www.niac.usra.edu/files/studies/final_report/391Grant.pdf)
 
 SpaceDonkey's target is narrower: use **many overlapping capture/release envelopes** so free flight becomes a routing resource, including alternate catches and recoverable misses, rather than merely a prescribed transfer arc between a small number of nodes.
+
+L.G. Meredith, [Rhobots in Space](https://github.com/F1R3FLY-io/publications/blob/main/rhobots-in-space/rhobots-in-space-v0.6.pdf), 2026.* builds and runs terms in rho calculus. Rhobots are spatial embodiments of processes in the rho calculus. They occupy a world, carry payloads, encounter one another, exchange those payloads, and continue processing. Space itself carries part of the meaning! Depth represents continuation and scale represents quotation.
